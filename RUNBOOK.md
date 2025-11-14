@@ -1,7 +1,7 @@
 # Runbook - Operational Visibility & Alerting
 
 ## Purpose
-This runbook guides operators on how to interpret alerts and take corrective actions for the Stage 2 setup.
+This runbook guides operators on how to interpret alerts and take corrective actions for the Stage 3 setup.
 
 ---
 
